@@ -1,0 +1,6 @@
+BG_COLOR = "#0b0f19"
+CARD_COLOR = "#111827"
+SIDEBAR_COLOR = "#0f172a"
+TEXT_COLOR = "white"
+ACCENT = "#7c3aed"
+ACCENT2 = "#06b6d4"
